@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ремонт двигателей VAG | Устранение масложора</title>
+    <meta name="description"
+        content="Капитальный ремонт и устранение масложора двигателей VAG с гарантией 1 год. Диагностика, замена поршневой, цепи ГРМ.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar-calc">
+        <div class="container">
+            <div class="d-flex-gap-20">
+                <input type="text" placeholder="Ваш телефон" class="top-bar-input">
+                <button class="top-bar-btn">Перезвоните мне</button>
+            </div>
+            <div class="top-contacts">
+                <a href="tel:+74993411621" class="contacts-link-header"><i class="fas fa-phone-alt"></i> +7 (499)
+                    341-16-21</a>
+                <a href="tel:+79258982775" class="contacts-link-header"><i class="fab fa-whatsapp"></i> +7 (925)
+                    898-27-75</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">dvigatelcdab.ru</a>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="main-nav">
+                <a href="repair-1.8.html">1.8 / 2.0 TSI</a>
+                <a href="repair-1.4.html">1.4 TSI</a>
+                <a href="repair-3.0.html">3.0 TFSI</a>
+                <a href="calculator.html" class="nav-green">Калькулятор</a>
+                <a href="parts.html">Запчасти</a>
+                <a href="prices.html">Цены</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="header-contact">
+                <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-slider-section">
+        <div class="swiper hero-slider">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <section class="hero"
+                        style="background-color: #111; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=1600');">
+                        <div class="container hero-content">
+                            <h1>Капитальный ремонт и устранение масложора VAG с гарантией 1 год</h1>
+                            <p>Профессиональный ремонт двигателей TSI, TFSI, FSI. Квалифицированные мастера и
+                                оригинальные запчасти.</p>
+                            <button class="btn btn-primary" onclick="scrollToQuiz()">Рассчитать стоимость</button>
+                        </div>
+                    </section>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <section class="hero"
+                        style="background-color: #111; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=1600');">
+                        <div class="container hero-content">
+                            <h1>Оригинальные запчасти и современное оборудование</h1>
+                            <p>Используем только проверенные комплектующие и спец-инструмент для глубокого ремонта
+                                двигателей CDAB, CDAA.</p>
+                            <button class="btn btn-primary" onclick="scrollToQuiz()">Получить консультацию</button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+            <!-- Add Pagination -->
+            <div class="swiper-pagination hero-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages" class="section advantages">
+        <div class="container">
+            <h2 class="section-title">Капремонт vs Контрактный ДВС</h2>
+            <div class="comparison-grid">
+                <div class="card comparison-card bad">
+                    <h3>Контрактный двигатель</h3>
+                    <ul>
+                        <li><span class="icon">❌</span> Гарантия 14-30 дней</li>
+                        <li><span class="icon">❌</span> Кот в мешке (реальный пробег неизвестен)</li>
+                        <li><span class="icon">❌</span> Риск повторного ремонта через месяц</li>
+                        <li><span class="icon">❌</span> Дополнительные расходы на снятие/установку если плохой</li>
+                    </ul>
+                </div>
+                <div class="card comparison-card good">
+                    <h3>Капитальный ремонт у нас</h3>
+                    <ul>
+                        <li><span class="icon">✅</span> <strong>Гарантия 1 год</strong> без ограничения пробега</li>
+                        <li><span class="icon">✅</span> Ресурс нового двигателя (0 км)</li>
+                        <li><span class="icon">✅</span> Прозрачная смета и фотоотчеты</li>
+                        <li><span class="icon">✅</span> Полное устранение "масложора"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section quiz-section">
+        <div class="container">
+            <h2 class="section-title">Узнайте стоимость ремонта за 1 минуту</h2>
+            <div class="quiz-container" id="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="quiz-step-content" id="quiz-content">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="section cases">
+        <div class="container text-center">
+            <h2 class="section-title">Наши работы</h2>
+            <div class="swiper cases-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card case-card">
+                            <div class="case-images">
+                                <div class="case-img-wrapper" data-label="ДО">
+                                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=800"
+                                        alt="Грязный двигатель" class="case-img">
+                                </div>
+                                <div class="case-img-wrapper" data-label="ПОСЛЕ">
+                                    <img src="https://images.unsplash.com/photo-1530046339160-ce3e5b097a2f?auto=format&fit=crop&q=80&w=800"
+                                        alt="Чистый двигатель" class="case-img">
+                                </div>
+                            </div>
+                            <div class="case-info">
+                                <h3>Чистка ГБЦ и клапанов</h3>
+                                <p>Audi A4 1.8 TFSI. Пробег 120 000 км. Полная очистка нагара, притирка клапанов.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card case-card">
+                            <div class="case-images">
+                                <div class="case-img-wrapper" data-label="ИЗНОС">
+                                    <img src="https://images.unsplash.com/photo-1597766353939-957270387063?auto=format&fit=crop&q=80&w=800"
+                                        alt="Изношенный поршень" class="case-img">
+                                </div>
+                                <div class="case-img-wrapper" data-label="НОВОЕ">
+                                    <img src="https://images.unsplash.com/photo-1599256621730-535171e28e50?auto=format&fit=crop&q=80&w=800"
+                                        alt="Новый поршень" class="case-img">
+                                </div>
+                            </div>
+                            <div class="case-info">
+                                <h3>Замена поршневой группы</h3>
+                                <p>VW Tiguan 2.0 TSI. Устранен "масложор" 1л/1000км. Установлена кованая поршневая.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card case-card">
+                            <div class="case-images">
+                                <div class="case-img-wrapper" data-label="ДО">
+                                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=800"
+                                        alt="Разбитый блок" class="case-img">
+                                </div>
+                                <div class="case-img-wrapper" data-label="ПОСЛЕ">
+                                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800"
+                                        alt="Собранный мотор" class="case-img">
+                                </div>
+                            </div>
+                            <div class="case-info">
+                                <h3>Капитальный ремонт ДВС</h3>
+                                <p>Skoda Octavia 1.8 TSI. Полное восстановление геометрии блока и замена всех вкладышей.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add Pagination -->
+                <div class="swiper-pagination"></div>
+                <!-- Add Navigation -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <div class="reviews-grid">
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">М</div>
+                        <div>
+                            <h4>Михаил</h4>
+                            <span class="car-model">VW Passat B7</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Сделали капиталку на 1.8 TSI. Масложор ушел полностью. Проехал уже 15 000
+                        км, уровень на месте. Спасибо парням за работу!"</p>
+                </div>
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">П</div>
+                        <div>
+                            <h4>Павел</h4>
+                            <span class="car-model">Audi A3</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Была проблема с перескоком цепи. Привез на эвакуаторе. Всё починили,
+                        заменили клапана, цепь. Машина едет как новая."</p>
+                </div>
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">А</div>
+                        <div>
+                            <h4>Алексей</h4>
+                            <span class="car-model">Skoda Octavia A7</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Грамотные специалисты по VAGам. Лишнего не навязывают. Цены адекватные по
+                        сравнению с официалами."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>VAG SERVICE</h3>
+                <p>Специализированный автосервис по ремонту двигателей VAG группы.</p>
+                <div class="footer-social">
+                    <a href="https://vk.com/dvigatelcdab" target="_blank" aria-label="VK"><i class="fab fa-vk"></i></a>
+                    <a href="https://www.youtube.com/channel/UC4MncMqxn9jp2EZHug49U2g" target="_blank"
+                        aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://chat.whatsapp.com/JfsBGhyJQ99BMOoWpyH8Zt" target="_blank" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-contacts">
+                <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                <p><i class="fas fa-phone-alt"></i> <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+                <p><i class="fas fa-clock"></i> Ежедневно с 9:00 до 21:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 VAG SERVICE. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

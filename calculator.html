@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рассчитать стоимость ремонта | VAG SERVICE</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Simulating the specific header from screenshot -->
+    <!-- Dynamic Top Bar -->
+    <div class="top-bar-calc">
+        <div class="container">
+            <div class="d-flex-gap-20">
+                <input type="text" placeholder="Ваш телефон" class="top-bar-input">
+                <button class="top-bar-btn">Перезвоните мне</button>
+            </div>
+            <div class="top-contacts">
+                <a href="tel:+74993411621" class="contacts-link-header"><i class="fas fa-phone-alt"></i> +7 (499)
+                    341-16-21</a>
+                <a href="tel:+79258982775" class="contacts-link-header"><i class="fab fa-whatsapp"></i> +7 (925)
+                    898-27-75</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation (Original) -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">dvigatelcdab.ru</a>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="main-nav">
+                <a href="repair-1.8.html">1.8 / 2.0 TSI</a>
+                <a href="repair-1.4.html">1.4 TSI</a>
+                <a href="repair-3.0.html">3.0 TFSI</a>
+                <a href="calculator.html" class="nav-green">Калькулятор</a>
+                <a href="parts.html">Запчасти</a>
+                <a href="prices.html">Цены</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contacts.html">Контакты</a>
+                <div class="nav-social">
+                    <a href="https://vk.com/dvigatelcdab" target="_blank" rel="noopener noreferrer" aria-label="VK"><i
+                            class="fab fa-vk"></i></a>
+                    <a href="https://www.youtube.com/channel/UC4MncMqxn9jp2EZHug49U2g" target="_blank"
+                        rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://chat.whatsapp.com/JfsBGhyJQ99BMOoWpyH8Zt" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="section pt-0">
+        <div class="container calc-layout">
+
+            <!-- Calculator Area -->
+            <div class="calc-main">
+                <h2 class="section-title mb-40 font-15">Заявка</h2>
+
+                <div class="quiz-progress">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+
+                <div id="calculator-app">
+                    <!-- Dynamic Content Here -->
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="btn-prev" id="prev-btn">Назад</button>
+                    <button class="btn-reset-red" id="reset-btn" onclick="resetCalculator()"><i class="fas fa-redo"></i>
+                        Сбросить</button>
+                    <!-- Next button will be rendered inside step for logic -->
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="calc-sidebar">
+                <h3>Что Вы получите:</h3>
+                <ul>
+                    <li>Предварительную вилку стоимости</li>
+                    <li>Список вероятных причин по симптомам</li>
+                    <li>План диагностики и сроки</li>
+                    <li>Красная маслёнка / сильный стук — лучше сразу звонить.</li>
+                </ul>
+                <a href="tel:+79990000000" class="call-btn-sidebar">Позвонить сейчас</a>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>VAG SERVICE</h3>
+                <p>Профессиональный ремонт двигателей VAG.</p>
+                <div class="footer-social">
+                    <a href="https://vk.com/dvigatelcdab" target="_blank" rel="noopener noreferrer" aria-label="VK"><i
+                            class="fab fa-vk"></i></a>
+                    <a href="https://www.youtube.com/channel/UC4MncMqxn9jp2EZHug49U2g" target="_blank"
+                        rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://chat.whatsapp.com/JfsBGhyJQ99BMOoWpyH8Zt" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-contacts">
+                <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                <p><i class="fas fa-phone-alt"></i> <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="legal-text">
+                Все ЦЕНЫ, указанные на сайте приведены как справочная информация и не являются публичной офертой,
+                определяемой
+                положениями статьи 437 Гражданского кодекса Российской Федерации и могут быть изменены в любое время без
+                предупреждения.
+            </div>
+        </div>
+    </footer>
+
+    <script src="calculator.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

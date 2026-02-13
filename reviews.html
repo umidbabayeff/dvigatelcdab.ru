@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы клиентов | VAG SERVICE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">dvigatelcdab.ru</a>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="main-nav">
+                <a href="repair-1.8.html">1.8 / 2.0 TSI</a>
+                <a href="repair-1.4.html">1.4 TSI</a>
+                <a href="repair-3.0.html">3.0 TFSI</a>
+                <a href="calculator.html" class="nav-green">Калькулятор</a>
+                <a href="parts.html">Запчасти</a>
+                <a href="prices.html">Цены</a>
+                <a href="reviews.html" class="active">Отзывы</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="header-contact">
+                <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Что говорят наши клиенты</h1>
+
+            <div class="reviews-grid">
+                <!-- Reusing Main Page Reviews -->
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">М</div>
+                        <div>
+                            <h4>Михаил</h4>
+                            <span class="car-model">VW Passat B7 1.8 TSI</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Сделали капиталку на 1.8 TSI. Масложор ушел полностью. Проехал уже 15 000
+                        км, уровень на месте. Спасибо парням за работу!"</p>
+                </div>
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">П</div>
+                        <div>
+                            <h4>Павел</h4>
+                            <span class="car-model">Audi A3 1.4 TSI</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Была проблема с перескоком цепи. Привез на эвакуаторе. Всё починили,
+                        заменили клапана, цепь. Машина едет как новая."</p>
+                </div>
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">А</div>
+                        <div>
+                            <h4>Алексей</h4>
+                            <span class="car-model">Skoda Octavia A7</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Грамотные специалисты по VAGам. Лишнего не навязывают. Цены адекватные по
+                        сравнению с официалами."</p>
+                </div>
+                <!-- New Reviews -->
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">Е</div>
+                        <div>
+                            <h4>Евгений</h4>
+                            <span class="car-model">Audi Q7 3.0 TFSI</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Приговорили мотор в другом сервисе из-за задиров. Здесь предложили
+                        гильзовку. Сделали за неделю, дали гарантию. Мотор шепчет."</p>
+                </div>
+                <div class="card review-card">
+                    <div class="review-header">
+                        <div class="avatar">С</div>
+                        <div>
+                            <h4>Сергей</h4>
+                            <span class="car-model">VW Tiguan 2.0 TSI</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Менял цепь ГРМ и чистил впуск. Машина стала отзывчивее. Понравилось
+                        отношение к клиенту."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>VAG SERVICE</h3>
+                <p>Профессиональный ремонт двигателей VAG.</p>
+                <div class="footer-social">
+                    <a href="https://vk.com/dvigatelcdab" target="_blank" rel="noopener noreferrer" aria-label="VK"><i
+                            class="fab fa-vk"></i></a>
+                    <a href="https://www.youtube.com/channel/UC4MncMqxn9jp2EZHug49U2g" target="_blank"
+                        rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://chat.whatsapp.com/JfsBGhyJQ99BMOoWpyH8Zt" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-contacts">
+                <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                <p><i class="fas fa-phone-alt"></i> <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
